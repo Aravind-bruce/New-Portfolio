@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | P. Aravind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <style>
+        .path-line {
+            background: linear-gradient(to bottom, #2563eb, #38bdf8);
+            width: 4px;
+        }
+        .floating-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(80px);
+            opacity: 0.18;
+            animation: floatOrb 10s ease-in-out infinite;
+            z-index: -1;
+        }
+        @keyframes floatOrb {
+            0%,100% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-30px) translateX(15px); }
+        }
+        .shine-card {
+            position: relative;
+            overflow: hidden;
+        }
+        .shine-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
+            transition: all 0.9s ease;
+        }
+        .shine-card:hover::before {
+            left: 100%;
+        }
+        .pulse-glow {
+            animation: pulseGlow 3s infinite;
+        }
+        @keyframes pulseGlow {
+            0%,100% { box-shadow: 0 0 0 rgba(37,99,235,0.15); }
+            50% { box-shadow: 0 0 30px rgba(37,99,235,0.25); }
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(180deg, #f8fbff 0%, #ffffff 35%, #eff6ff 100%);
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+        .mesh-bg {
+            position: fixed;
+            inset: 0;
+            background-image: linear-gradient(rgba(59,130,246,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(59,130,246,0.05) 1px, transparent 1px);
+            background-size: 32px 32px;
+            z-index: -2;
+        }
+        .glass {
+            background: rgba(255,255,255,0.82);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(255,255,255,0.65);
+            box-shadow: 0 20px 40px rgba(37,99,235,0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #2563eb, #0ea5e9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .edu-card:hover { transform: translateY(-8px); }
+        .edu-card { transition: all .4s ease; }
+        .nav-link::after {
+            content:''; display:block; width:0; height:2px; background:#2563eb; transition:width .3s;
+        }
+        .nav-link:hover::after { width:100%; }
+    </style>
+</head>
+<body>
+<div class="floating-orb w-80 h-80 bg-blue-300 top-24 left-10"></div>
+<div class="floating-orb w-80 h-80 bg-sky-300 bottom-20 right-10"></div>
+<div class="floating-orb w-72 h-72 bg-cyan-200 top-1/2 left-1/2"></div>
+<div class="mesh-bg"></div>
+
+<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="text-2xl font-extrabold">ARAVIND<span class="text-blue-600">.P</span></div>
+      <div class="hidden lg:flex gap-6 text-xs font-bold uppercase tracking-wider text-slate-500">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="education.html" class="nav-link text-blue-600">Education</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="contact.html" class="nav-link ">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+<!-- HERO DASHBOARD -->
+<section class="max-w-7xl mx-auto px-6 py-24" data-aos="fade-up">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7" data-aos="fade-right">
+            <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-6">Educational Command Center</p>
+            <h1 class="text-6xl lg:text-7xl font-extrabold leading-tight mb-8">
+                Academic Performance Engineered for <span class="gradient-text">Elite Innovation</span>
+            </h1>
+            <p class="text-xl text-slate-600 leading-relaxed max-w-3xl mb-10">
+                My education is not just qualification—it is the strategic foundation powering my trajectory in AI, full stack systems, robotics, and enterprise-scale technological leadership.
+            </p>
+            <div class="grid sm:grid-cols-3 gap-6">
+                <div class="glass shine-card rounded-3xl p-8 text-center edu-card pulse-glow">
+                    <div class="text-5xl font-extrabold text-blue-600">9.5</div>
+                    <div class="text-sm uppercase tracking-wider text-slate-400 font-bold mt-2">B.Tech GPA</div>
+                </div>
+                <div class="glass shine-card rounded-3xl p-8 text-center edu-card pulse-glow">
+                    <div class="text-5xl font-extrabold text-sky-500">95.5%</div>
+                    <div class="text-sm uppercase tracking-wider text-slate-400 font-bold mt-2">HSC Score</div>
+                </div>
+                <div class="glass shine-card rounded-3xl p-8 text-center edu-card pulse-glow">
+                    <div class="text-5xl font-extrabold text-slate-900">Top</div>
+                    <div class="text-sm uppercase tracking-wider text-slate-400 font-bold mt-2">Academic Rank</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5" data-aos="fade-left">
+            <div class="glass rounded-[36px] p-8">
+                <h3 class="text-3xl font-extrabold mb-8">Academic Focus Matrix</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2"><span>Artificial Intelligence</span><span>95%</span></div>
+                        <div class="h-3 bg-slate-200 rounded-full"><div class="h-3 rounded-full bg-blue-600" style="width:95%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span>Data Science</span><span>93%</span></div>
+                        <div class="h-3 bg-slate-200 rounded-full"><div class="h-3 rounded-full bg-sky-500" style="width:93%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span>Software Engineering</span><span>92%</span></div>
+                        <div class="h-3 bg-slate-200 rounded-full"><div class="h-3 rounded-full bg-cyan-500" style="width:92%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2"><span>Innovation Execution</span><span>98%</span></div>
+                        <div class="h-3 bg-slate-200 rounded-full"><div class="h-3 rounded-full bg-indigo-500" style="width:98%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION ROADMAP -->
+<section class="max-w-6xl mx-auto px-6 py-24">
+    <div class="text-center mb-20" data-aos="fade-up">
+        <p class="uppercase tracking-[0.35em] text-sm text-slate-400 font-bold mb-4">Progressive Learning Architecture</p>
+        <h2 class="text-5xl font-extrabold">Educational Evolution Path</h2>
+    </div>
+    <div class="relative">
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 -translate-x-1/2 path-line rounded-full"></div>
+        <div class="space-y-16">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="neo-card glass rounded-[36px] p-10 md:text-right" data-aos="fade-right">
+                    <h3 class="text-3xl font-extrabold mb-4">School Foundation</h3>
+                    <p class="text-slate-600">Established discipline, analytical reasoning, and high-performance learning systems.</p>
+                </div>
+                <div></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div></div>
+                <div class="neo-card glass rounded-[36px] p-10" data-aos="fade-left">
+                    <h3 class="text-3xl font-extrabold mb-4">Higher Secondary Excellence</h3>
+                    <p class="text-slate-600">Achieved 95.5% with rank-level distinction, proving sustained academic leadership.</p>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="neo-card glass rounded-[36px] p-10 md:text-right" data-aos="fade-right">
+                    <h3 class="text-3xl font-extrabold mb-4">B.Tech AI & DS Specialization</h3>
+                    <p class="text-slate-600">Advanced engineering in AI, SaaS, cloud, software systems, and future robotics alignment.</p>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KNOWLEDGE DOMAINS -->
+<section class="max-w-7xl mx-auto px-6 py-24" data-aos="fade-up">
+    <div class="glass shine-card rounded-[40px] p-16 bg-gradient-to-br from-white via-sky-50 to-blue-50">
+        <div class="text-center mb-16">
+            <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Knowledge Domains</p>
+            <h2 class="text-5xl font-extrabold gradient-text">Core Academic Ecosystem</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="text-center"><h3 class="text-2xl font-extrabold mb-3">AI/ML</h3><p class="text-slate-600">Predictive systems, deep learning, and intelligent automation.</p></div>
+            <div class="text-center"><h3 class="text-2xl font-extrabold mb-3">Data Science</h3><p class="text-slate-600">Analytics, structured intelligence, and data-driven problem solving.</p></div>
+            <div class="text-center"><h3 class="text-2xl font-extrabold mb-3">Cloud</h3><p class="text-slate-600">AWS systems, scalable deployment, and enterprise infrastructure.</p></div>
+            <div class="text-center"><h3 class="text-2xl font-extrabold mb-3">Product Engineering</h3><p class="text-slate-600">Full stack systems and innovation-focused technical execution.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- DISTINCTIVE EDGE -->
+<section class="max-w-7xl mx-auto px-6 py-24" data-aos="fade-up">
+    <div class="text-center mb-16">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Competitive Edge</p>
+        <h2 class="text-5xl font-extrabold">Why My Education Stands Out</h2>
+    </div>
+    <div class="grid lg:grid-cols-4 gap-8">
+        <div class="glass shine-card rounded-3xl p-10 edu-card hover-lift"><h3 class="text-2xl font-extrabold mb-4">Academic + Practical</h3><p class="text-slate-600">Strong classroom excellence combined with deployable real-world innovation.</p></div>
+        <div class="glass shine-card rounded-3xl p-10 edu-card hover-lift"><h3 class="text-2xl font-extrabold mb-4">National Recognition</h3><p class="text-slate-600">Education validated by award-winning project leadership and innovation.</p></div>
+        <div class="glass shine-card rounded-3xl p-10 edu-card hover-lift"><h3 class="text-2xl font-extrabold mb-4">Future Robotics Path</h3><p class="text-slate-600">Educational strategy aligned with robotics and next-generation technologies.</p></div>
+        <div class="glass shine-card rounded-3xl p-10 edu-card hover-lift"><h3 class="text-2xl font-extrabold mb-4">Founder-Level Thinking</h3><p class="text-slate-600">Learning focused on building industries, not just employment readiness.</p></div>
+    </div>
+</section>
+
+<section class="py-24 bg-slate-900 text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-5xl font-extrabold mb-8">Education Powering Industry Transformation</h2>
+        <p class="text-slate-300 text-xl max-w-3xl mx-auto mb-10">My academic journey is intentionally designed to fuel leadership across AI, enterprise systems, robotics, and globally scalable innovation.</p>
+        <a href="skills.html" class="px-10 py-4 bg-blue-600 rounded-2xl font-bold hover:bg-blue-500 transition">Explore Technical Skills</a>
+    </div>
+</section>
+
+<footer class="py-10 text-center text-xs uppercase tracking-widest text-slate-400 bg-slate-950">
+    © 2026 P. Aravind — Education Engineered for Leadership
+</footer>
+<script>AOS.init({duration:1000,once:true});</script>
+</body>
+</html>

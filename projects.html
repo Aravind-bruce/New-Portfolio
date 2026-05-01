@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | P. Aravind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(180deg, #f8fbff 0%, #ffffff 30%, #eff6ff 100%);
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(37,99,235,0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+      z-index: -2;
+    }
+    .glass {
+      background: rgba(255,255,255,0.78);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.65);
+      box-shadow: 0 20px 50px rgba(37,99,235,0.08);
+    }
+    .gradient-text {
+      background: linear-gradient(90deg,#2563eb,#0ea5e9,#38bdf8);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    .nav-link::after {
+      content:''; display:block; width:0; height:2px; background:#2563eb; transition:.3s;
+    }
+    .nav-link:hover::after { width:100%; }
+    .project-card {
+      transition: all .4s ease;
+      overflow: hidden;
+    }
+    .project-card:hover {
+      transform: translateY(-4px) scale(1.01);
+      transform: translateY(-6px);
+      box-shadow: 0 25px 60px rgba(37,99,235,0.14);
+    }
+    .project-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.7s ease;
+    }
+    .project-card.active .project-content {
+      max-height: 950px;
+    }
+    .plus-icon {
+      background: linear-gradient(135deg,#2563eb,#38bdf8);
+      box-shadow: 0 10px 25px rgba(37,99,235,0.25);
+      transition: transform 0.4s ease;
+    }
+    .project-card.active .plus-icon {
+      transform: rotate(135deg) scale(1.08);
+      transform: rotate(45deg);
+    }
+    .float {
+      animation: float 8s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%,100% { transform: translateY(0px); }
+      50% { transform: translateY(-18px); }
+    }
+    .screenshot-box {
+      border: 2px dashed rgba(37,99,235,0.25);
+      background: linear-gradient(135deg, #f8fbff, #dbeafe);
+    }
+      .accordion-wave {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(37,99,235,0.05), transparent);
+      transform: translateX(-100%);
+      transition: .8s;
+    }
+    .project-card:hover .accordion-wave {
+      transform: translateX(100%);
+    }
+  </style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="absolute top-20 left-10 w-72 h-72 bg-blue-200 rounded-full blur-3xl opacity-30 float"></div>
+<div class="absolute bottom-20 right-10 w-72 h-72 bg-sky-200 rounded-full blur-3xl opacity-30 float"></div>
+
+<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="text-2xl font-extrabold">ARAVIND<span class="text-blue-600">.P</span></div>
+      <div class="hidden lg:flex gap-6 text-xs font-bold uppercase tracking-wider text-slate-500">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="education.html" class="nav-link">Education</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link text-blue-600">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 py-24 text-center">
+  <p class="uppercase tracking-[0.35em] text-sm text-slate-400 font-bold mb-6">Innovation Portfolio Architecture</p>
+  <h1 class="text-6xl lg:text-8xl font-extrabold leading-tight mb-8">
+    My <span class="gradient-text">Projects</span> Build Real-World Transformation.
+  </h1>
+  <p class="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+    A premium showcase of enterprise systems, AI innovation, blockchain solutions, and scalable products—designed not as concepts, but as deployable ecosystems.
+  </p>
+</section>
+
+<!-- PROJECTS MASTER ACCORDION -->
+<section class="max-w-7xl mx-auto px-6 pb-24 space-y-6">
+
+    
+    <!-- SMART AGRO -->
+    <div class="project-card glass rounded-[28px] border border-blue-100 overflow-hidden hover:shadow-2xl transition-all duration-500" data-aos="fade-up">
+        <button class="relative w-full flex justify-between items-center p-6 lg:p-7 text-left toggle-btn bg-gradient-to-r from-white via-sky-50 to-blue-50 hover:from-blue-50 hover:to-sky-100 transition-all duration-500">
+            <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-400 font-bold mb-3">AI + Agriculture</p>
+                <h2 class="text-2xl lg:text-3xl font-extrabold">Smart Agro AI Platform</h2>
+                <p class="text-slate-500 mt-3 text-base">AI-powered agriculture ecosystem for crop intelligence and smart farming.</p>
+            </div>
+            <div class="plus-icon w-12 h-12 rounded-full text-white flex items-center justify-center text-3xl font-light">+</div>
+        <div class="accordion-wave"></div></button>
+        <div class="project-content bg-gradient-to-br from-white via-sky-50 to-blue-50 border-t border-slate-100 px-6 lg:px-7 pb-7">
+            <div class="grid lg:grid-cols-12 gap-6 pt-4">
+                <div class="lg:col-span-7 space-y-8">
+                    <div><h3 class="text-xl font-extrabold mb-4 gradient-text">Project Overview</h3><p class="text-base text-slate-600 leading-relaxed">Designed an intelligent farming platform integrating AI disease prediction, crop monitoring, yield forecasting, and farmer support dashboards to improve agricultural productivity.</p></div>
+                    <div><h3 class="text-xl font-extrabold mb-4">Core Features</h3><div class="grid md:grid-cols-2 gap-4 text-slate-700"><div class="glass rounded-2xl p-4">• Crop disease prediction</div><div class="glass rounded-2xl p-4">• Smart irrigation support</div><div class="glass rounded-2xl p-4">• Environmental monitoring</div><div class="glass rounded-2xl p-4">• Yield analytics</div><div class="glass rounded-2xl p-4">• Farmer SaaS dashboard</div><div class="glass rounded-2xl p-4">• Scalable rural deployment</div></div></div>
+                </div>
+                <div class="lg:col-span-5 space-y-4">
+                  <div class="grid grid-cols-2 gap-4">
+  
+                      <div class="rounded-[24px] overflow-hidden border-2 border-blue-200 shadow-lg bg-white">
+                          <img src="pro11.png"
+                               alt="Smart Agro Screenshot 1"
+                               class="w-full h-[180px] object-cover hover:scale-105 transition duration-500">
+                      </div>
+  
+                      <div class="rounded-[24px] overflow-hidden border-2 border-blue-200 shadow-lg bg-white">
+                          <img src="pro12.png"
+                               alt="Smart Agro Screenshot 2"
+                               class="w-full h-[180px] object-cover hover:scale-105 transition duration-500">
+                      </div>
+  
+                  </div>
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEALTHCARE -->
+    <div class="project-card glass rounded-[28px] border border-blue-100 overflow-hidden hover:shadow-2xl transition-all duration-500" data-aos="fade-up">
+        <button class="relative w-full flex justify-between items-center p-6 lg:p-7 text-left toggle-btn bg-gradient-to-r from-white via-sky-50 to-blue-50 hover:from-blue-50 hover:to-sky-100 transition-all duration-500">
+            <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-400 font-bold mb-3">Healthcare + AI</p>
+                <h2 class="text-2xl lg:text-3xl font-extrabold">Medical Prediction & Health Platform</h2>
+                <p class="text-slate-500 mt-3 text-base">Predictive healthcare SaaS for diagnostics and patient intelligence.</p>
+            </div>
+            <div class="plus-icon w-12 h-12 rounded-full text-white flex items-center justify-center text-3xl font-light">+</div>
+        <div class="accordion-wave"></div></button>
+        <div class="project-content bg-gradient-to-br from-white via-sky-50 to-blue-50 border-t border-slate-100 px-6 lg:px-7 pb-7">
+            <div class="grid lg:grid-cols-12 gap-6 pt-4">
+                <div class="lg:col-span-7 space-y-8">
+                    <div><h3 class="text-xl font-extrabold mb-4 gradient-text">Project Overview</h3><p class="text-base text-slate-600 leading-relaxed">Built a healthcare analytics ecosystem for disease prediction, patient monitoring, and digital health decision-making using machine learning models.</p></div>
+                    <div><h3 class="text-xl font-extrabold mb-4">Core Features</h3><div class="grid md:grid-cols-2 gap-4 text-slate-700"><div class="glass rounded-2xl p-4">• Disease prediction</div><div class="glass rounded-2xl p-4">• Patient dashboards</div><div class="glass rounded-2xl p-4">• Medical data analysis</div><div class="glass rounded-2xl p-4">• Real-time monitoring</div><div class="glass rounded-2xl p-4">• SaaS scalability</div><div class="glass rounded-2xl p-4">• Healthcare optimization</div></div></div>
+                </div>
+                <div class="lg:col-span-5 space-y-4">
+                  <div class="grid grid-cols-2 gap-4">
+  
+                      <div class="rounded-[24px] overflow-hidden border-2 border-blue-200 shadow-lg bg-white">
+                          <img src="pro21.png"
+                               alt="Smart Agro Screenshot 1"
+                               class="w-full h-[180px] object-cover hover:scale-105 transition duration-500">
+                      </div>
+  
+                      <div class="rounded-[24px] overflow-hidden border-2 border-blue-200 shadow-lg bg-white">
+                          <img src="pro22.png"
+                               alt="Smart Agro Screenshot 2"
+                               class="w-full h-[180px] object-cover hover:scale-105 transition duration-500">
+                      </div>
+  
+                  </div>
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BLOCKCHAIN -->
+    <div class="project-card glass rounded-[28px] border border-blue-100 overflow-hidden hover:shadow-2xl transition-all duration-500" data-aos="fade-up">
+        <button class="relative w-full flex justify-between items-center p-6 lg:p-7 text-left toggle-btn bg-gradient-to-r from-white via-sky-50 to-blue-50 hover:from-blue-50 hover:to-sky-100 transition-all duration-500">
+            <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-400 font-bold mb-3">Blockchain + Security</p>
+                <h2 class="text-2xl lg:text-3xl font-extrabold">National Blockchain Innovation System</h2>
+                <p class="text-slate-500 mt-3 text-base">Award-recognized blockchain platform for transparency and security.</p>
+            </div>
+            <div class="plus-icon w-12 h-12 rounded-full text-white flex items-center justify-center text-3xl font-light">+</div>
+        <div class="accordion-wave"></div></button>
+        <div class="project-content bg-gradient-to-br from-white via-sky-50 to-blue-50 border-t border-slate-100 px-6 lg:px-7 pb-7">
+            <div class="grid lg:grid-cols-12 gap-6 pt-4">
+                <div class="lg:col-span-7 space-y-8">
+                    <div><h3 class="text-xl font-extrabold mb-4 gradient-text">Project Overview</h3><p class="text-base text-slate-600 leading-relaxed">Engineered blockchain-based secure systems focused on decentralized trust, transparency, and enterprise-level digital verification.</p></div>
+                    <div><h3 class="text-xl font-extrabold mb-4">Core Features</h3><div class="grid md:grid-cols-2 gap-4 text-slate-700"><div class="glass rounded-2xl p-4">• Decentralized security</div><div class="glass rounded-2xl p-4">• Transparency protocols</div><div class="glass rounded-2xl p-4">• Data immutability</div><div class="glass rounded-2xl p-4">• Enterprise trust systems</div><div class="glass rounded-2xl p-4">• National innovation impact</div><div class="glass rounded-2xl p-4">• Fintech scalability</div></div></div>
+                </div>
+                <div class="lg:col-span-5 space-y-4">
+                  <div class="grid grid-cols-2 gap-4">
+  
+                      
+  
+                  </div>
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BUSINESS SAAS -->
+    <div class="project-card glass rounded-[28px] border border-blue-100 overflow-hidden hover:shadow-2xl transition-all duration-500" data-aos="fade-up">
+        <button class="relative w-full flex justify-between items-center p-6 lg:p-7 text-left toggle-btn bg-gradient-to-r from-white via-sky-50 to-blue-50 hover:from-blue-50 hover:to-sky-100 transition-all duration-500">
+            <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-400 font-bold mb-3">Enterprise + SaaS</p>
+                <h2 class="text-2xl lg:text-3xl font-extrabold">Business SaaS & Product Ecosystems</h2>
+                <p class="text-slate-500 mt-3 text-base">Scalable software systems for business automation and product innovation.</p>
+            </div>
+            <div class="plus-icon w-12 h-12 rounded-full text-white flex items-center justify-center text-3xl font-light">+</div>
+        <div class="accordion-wave"></div></button>
+        <div class="project-content bg-gradient-to-br from-white via-sky-50 to-blue-50 border-t border-slate-100 px-6 lg:px-7 pb-7">
+            <div class="grid lg:grid-cols-12 gap-6 pt-4">
+                <div class="lg:col-span-7 space-y-8">
+                    <div><h3 class="text-xl font-extrabold mb-4 gradient-text">Project Overview</h3><p class="text-base text-slate-600 leading-relaxed">Developed enterprise software ecosystems focused on workflow automation, cloud deployment, product scalability, and business transformation.</p></div>
+                    <div><h3 class="text-xl font-extrabold mb-4">Core Features</h3><div class="grid md:grid-cols-2 gap-4 text-slate-700"><div class="glass rounded-2xl p-4">• Workflow automation</div><div class="glass rounded-2xl p-4">• Full stack systems</div><div class="glass rounded-2xl p-4">• Cloud integration</div><div class="glass rounded-2xl p-4">• Business dashboards</div><div class="glass rounded-2xl p-4">• Product scalability</div><div class="glass rounded-2xl p-4">• Enterprise readiness</div></div></div>
+                </div>
+                <div class="lg:col-span-5 space-y-4">
+                  <div class="grid grid-cols-2 gap-4">
+  
+                     
+  
+                  </div>
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PORTFOLIO/UIUX -->
+    <div class="project-card glass rounded-[28px] border border-blue-100 overflow-hidden hover:shadow-2xl transition-all duration-500" data-aos="fade-up">
+        <button class="relative w-full flex justify-between items-center p-6 lg:p-7 text-left toggle-btn bg-gradient-to-r from-white via-sky-50 to-blue-50 hover:from-blue-50 hover:to-sky-100 transition-all duration-500">
+            <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-400 font-bold mb-3">UI/UX + Web Design</p>
+                <h2 class="text-2xl lg:text-3xl font-extrabold">Premium Portfolio & Design Systems</h2>
+                <p class="text-slate-500 mt-3 text-base">Creative web experiences with recruiter-grade premium branding.</p>
+            </div>
+            <div class="plus-icon w-12 h-12 rounded-full text-white flex items-center justify-center text-3xl font-light">+</div>
+        <div class="accordion-wave"></div></button>
+        <div class="project-content bg-gradient-to-br from-white via-sky-50 to-blue-50 border-t border-slate-100 px-6 lg:px-7 pb-7">
+            <div class="grid lg:grid-cols-12 gap-6 pt-4">
+                <div class="lg:col-span-7 space-y-8">
+                    <div><h3 class="text-xl font-extrabold mb-4 gradient-text">Project Overview</h3><p class="text-base text-slate-600 leading-relaxed">Designed advanced portfolio ecosystems and user-centric web systems emphasizing premium branding, motion, and recruiter-focused presentation.</p></div>
+                    <div><h3 class="text-xl font-extrabold mb-4">Core Features</h3><div class="grid md:grid-cols-2 gap-4 text-slate-700"><div class="glass rounded-2xl p-4">• Premium UI systems</div><div class="glass rounded-2xl p-4">• Responsive architecture</div><div class="glass rounded-2xl p-4">• Brand storytelling</div><div class="glass rounded-2xl p-4">• Visual innovation</div><div class="glass rounded-2xl p-4">• Motion design</div><div class="glass rounded-2xl p-4">• Recruiter optimization</div></div></div>
+                </div>
+                <div class="lg:col-span-5 space-y-4">
+                  <div class="grid grid-cols-2 gap-4">
+  
+                      
+  
+                  </div>
+              </div>
+            </div>
+        </div>
+    </div>
+
+
+</section>
+
+<!-- CTA -->
+<section class="py-24 bg-gradient-to-r from-slate-900 via-blue-900 to-slate-900 text-white">
+  <div class="max-w-5xl mx-auto px-6 text-center" data-aos="zoom-in-up">
+    <h2 class="text-3xl font-extrabold mb-8">Projects Designed to Build Industries</h2>
+    <p class="text-slate-300 text-xl max-w-3xl mx-auto mb-10">Each project represents scalable execution, strategic product thinking, and innovation engineered for meaningful impact.</p>
+    <a href="experience.html" class="px-10 py-4 bg-blue-600 rounded-2xl font-bold hover:bg-blue-500 transition">Explore Experience</a>
+  </div>
+</section>
+
+<footer class="py-10 text-center text-xs uppercase tracking-widest text-slate-400 bg-slate-950">
+  © 2026 P. Aravind — Projects Engineered for Transformation
+</footer>
+
+<script>
+  AOS.init({ duration: 1000, once: true });
+
+  const toggles = document.querySelectorAll('.toggle-btn');
+  toggles.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.parentElement;
+      card.classList.toggle('active');
+    });
+  });
+</script>
+</body>
+</html>

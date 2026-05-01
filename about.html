@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | P. Aravind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <style>
+        :root {
+            --primary: #2563eb;
+            --sky: #38bdf8;
+        }
+        body {
+            zoom: 1.05;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(to bottom right, #ffffff, #f0f9ff, #e0f2fe);
+            color: #0f172a;
+            overflow-x: hidden;
+        }
+        .bg-pattern {
+            position: fixed;
+            inset: 0;
+            background-image: radial-gradient(#dbeafe 1px, transparent 1px);
+            background-size: 28px 28px;
+            opacity: 0.45;
+            z-index: -2;
+        }
+        .glass {
+            background: rgba(255,255,255,0.75);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(255,255,255,0.6);
+            box-shadow: 0 20px 40px rgba(37,99,235,0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #2563eb, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .floating-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(70px);
+            opacity: 0.22;
+            animation: floatOrb 8s ease-in-out infinite;
+        }
+        @keyframes floatOrb {
+            0%,100% { transform: translateY(0px); }
+            50% { transform: translateY(-25px); }
+        }
+        .hover-lift {
+            transition: all 0.4s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(37,99,235,0.14);
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width .3s;
+        }
+        .nav-link:hover::after { width: 100%; }
+        .timeline-line {
+            position: absolute;
+            left: 18px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #2563eb, #38bdf8);
+        }
+    </style>
+</head>
+<body>
+<div class="floating-orb w-72 h-72 bg-blue-300 top-20 left-10"></div>
+<div class="floating-orb w-72 h-72 bg-sky-300 bottom-20 right-10"></div>
+<div class="bg-pattern"></div>
+
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="text-2xl font-extrabold">ARAVIND<span class="text-blue-600">.P</span></div>
+      <div class="hidden lg:flex gap-6 text-xs font-bold uppercase tracking-wider text-slate-500">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link text-blue-600">About</a>
+        <a href="education.html" class="nav-link">Education</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="experience.html" class="nav-link">Experience</a>
+        <a href="achievements.html" class="nav-link">Achievements</a>
+        <a href="contact.html" class="nav-link ">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 py-24 lg:py-28 grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-6">Personal Identity</p>
+        <h1 class="text-6xl lg:text-7xl font-extrabold leading-tight mb-8">
+            Beyond Code, I Build <span class="gradient-text">Transformative Systems</span>.
+        </h1>
+        <p class="text-xl text-slate-600 leading-relaxed max-w-2xl mb-8">
+            I am an innovation-focused AI & Full Stack Engineer dedicated to architecting scalable platforms that solve real-world challenges through intelligence, automation, and technical excellence.
+        </p>
+        <div class="grid grid-cols-2 gap-6 max-w-xl">
+            <div class="glass rounded-3xl p-6 text-center">
+                <div class="text-4xl font-extrabold">2023–2027</div>
+                <div class="text-sm uppercase text-slate-400 font-bold">B.Tech Journey</div>
+            </div>
+            <div class="glass rounded-3xl p-6 text-center">
+                <div class="text-4xl font-extrabold">9.5</div>
+                <div class="text-sm uppercase text-slate-400 font-bold">Academic GPA</div>
+            </div>
+        </div>
+    </div>
+
+    <div data-aos="fade-left" class="space-y-6">
+        <div class="glass rounded-[32px] p-8 hover-lift">
+            <p class="text-xs uppercase text-slate-400 font-bold mb-3">Professional Identity</p>
+            <h3 class="text-2xl font-extrabold mb-4">AI Engineer • Full Stack Architect • Innovation Builder</h3>
+            <p class="text-slate-600 leading-relaxed">
+                Specializing in enterprise SaaS, machine learning ecosystems, cloud deployment, blockchain innovation, and scalable product engineering with a focus on measurable real-world transformation.
+            </p>
+        </div>
+        <div class="glass rounded-[32px] p-8 hover-lift">
+            <p class="text-xs uppercase text-slate-400 font-bold mb-3">Core Differentiator</p>
+            <p class="text-slate-600 leading-relaxed">
+                Combining academic excellence, national innovation recognition, and advanced technical execution to deliver future-ready digital systems beyond traditional student-level engineering.
+            </p>
+        </div>
+        <div class="glass rounded-[32px] p-8 hover-lift bg-gradient-to-br from-blue-50 via-white to-sky-50">
+            <p class="text-xs uppercase text-slate-400 font-bold mb-3">Long-Term Mission</p>
+            <h3 class="text-2xl font-extrabold gradient-text">To architect intelligent ecosystems that redefine industries globally.</h3>
+        </div>
+    </div>
+</section>
+
+<!-- STORY -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">My Story</p>
+        <h2 class="text-5xl font-extrabold">Engineering With Purpose</h2>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Problem Solver</h3>
+            <p class="text-slate-600">Focused on solving complex industrial, healthcare, educational, and agricultural challenges using scalable digital systems.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Innovation Leader</h3>
+            <p class="text-slate-600">Recognized nationally for blockchain and enterprise innovation, consistently delivering beyond academic standards.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Future Visionary</h3>
+            <p class="text-slate-600">Driven toward AI, robotics, SaaS, and transformative product ecosystems that scale globally.</p>
+        </div>
+            <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Leadership Builder</h3>
+            <p class="text-slate-600">Leading innovation-driven projects, technical collaborations, and strategic system development with execution-focused precision.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Adaptive Technologist</h3>
+            <p class="text-slate-600">Continuously evolving across AI, cloud, SaaS, robotics, blockchain, and enterprise technologies to remain future-ready.</p>
+        </div>
+    </div>
+</section>
+
+<!-- JOURNEY TIMELINE -->
+<section class="max-w-6xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Career Evolution</p>
+        <h2 class="text-5xl font-extrabold">Journey Timeline</h2>
+    </div>
+    <div class="relative max-w-4xl mx-auto">
+        <div class="timeline-line hidden md:block"></div>
+        <div class="space-y-10">
+            <div class="glass rounded-3xl p-8 md:ml-16 relative hover-lift">
+                <div class="absolute -left-11 top-10 w-5 h-5 rounded-full bg-sky-300 border-4 border-white hidden md:block"></div>
+                <h3 class="text-2xl font-extrabold">Advanced Full Stack & Cloud Integration</h3>
+                <p class="text-slate-500 font-semibold">Scaling enterprise-grade SaaS, AWS systems, and deployment ecosystems</p>
+            </div>
+            <div class="glass rounded-3xl p-8 md:ml-16 relative hover-lift">
+                <div class="absolute -left-11 top-10 w-5 h-5 rounded-full bg-blue-300 border-4 border-white hidden md:block"></div>
+                <h3 class="text-2xl font-extrabold">Future Robotics & Emerging Technology Expansion</h3>
+                <p class="text-slate-500 font-semibold">Building toward robotics, intelligent automation, and global-scale innovation systems</p>
+            </div>
+            <div class="glass rounded-3xl p-8 md:ml-16 relative hover-lift">
+                <div class="absolute -left-11 top-10 w-5 h-5 rounded-full bg-blue-600 border-4 border-white hidden md:block"></div>
+                <h3 class="text-2xl font-extrabold">Academic Excellence Foundation</h3>
+                <p class="text-slate-500 font-semibold">High academic performance and technical specialization</p>
+            </div>
+            <div class="glass rounded-3xl p-8 md:ml-16 relative hover-lift">
+                <div class="absolute -left-11 top-10 w-5 h-5 rounded-full bg-sky-500 border-4 border-white hidden md:block"></div>
+                <h3 class="text-2xl font-extrabold">National Innovation Recognition</h3>
+                <p class="text-slate-500 font-semibold">Blockchain and product innovation leadership</p>
+            </div>
+            <div class="glass rounded-3xl p-8 md:ml-16 relative hover-lift">
+                <div class="absolute -left-11 top-10 w-5 h-5 rounded-full bg-blue-400 border-4 border-white hidden md:block"></div>
+                <h3 class="text-2xl font-extrabold">Enterprise AI & SaaS Expansion</h3>
+                <p class="text-slate-500 font-semibold">Healthcare, agriculture, finance, and cloud-scale systems</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VALUES -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="glass rounded-[40px] p-16 bg-gradient-to-br from-blue-50 via-white to-sky-50">
+        <div class="text-center mb-12">
+            <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Core Values</p>
+            <h2 class="text-5xl font-extrabold gradient-text">Mission & Leadership Principles</h2>
+        </div>
+        <div class="grid md:grid-cols-5 gap-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-extrabold mb-3">Innovation</h3>
+                <p class="text-slate-600">Engineering beyond conventional limits.</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-2xl font-extrabold mb-3">Scalability</h3>
+                <p class="text-slate-600">Building systems designed for meaningful growth.</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-2xl font-extrabold mb-3">Impact</h3>
+                <p class="text-slate-600">Technology that creates measurable transformation.</p>
+            </div>
+                    <div class="text-center">
+                <h3 class="text-2xl font-extrabold mb-3">Leadership</h3>
+                <p class="text-slate-600">Driving innovation with strategic technical execution, team synergy, and visionary product development.</p>
+            </div>
+            <div class="text-center">
+                <h3 class="text-2xl font-extrabold mb-3">Resilience</h3>
+                <p class="text-slate-600">Maintaining consistent excellence through continuous learning, adaptability, and execution across evolving technologies.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROFESSIONAL HIGHLIGHTS -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Professional Strength</p>
+        <h2 class="text-5xl font-extrabold">Expanded Strategic Value</h2>
+    </div>
+    <div class="grid lg:grid-cols-4 gap-8">
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Enterprise Product Thinking</h3>
+            <p class="text-slate-600">Architecting scalable systems with long-term business viability, user-centered design, and technical sustainability.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Cross-Domain Expertise</h3>
+            <p class="text-slate-600">Integrating AI, cloud, SaaS, blockchain, and automation to solve diverse real-world challenges.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Execution Excellence</h3>
+            <p class="text-slate-600">Transforming concepts into deployable systems through disciplined engineering and innovation leadership.</p>
+        </div>
+        <div class="glass rounded-[32px] p-10 hover-lift">
+            <h3 class="text-2xl font-extrabold mb-4">Global Career Vision</h3>
+            <p class="text-slate-600">Positioned for future leadership across advanced robotics, enterprise software, and transformative technology ecosystems.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS PREVIEW -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="glass rounded-[40px] p-16 bg-gradient-to-br from-blue-50 via-white to-sky-50">
+        <div class="text-center mb-12">
+            <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Continuous Learning</p>
+            <h2 class="text-5xl font-extrabold gradient-text">Certifications & Growth Commitment</h2>
+        </div>
+        <div class="grid md:grid-cols-4 gap-8 text-center">
+            <div>
+                <h3 class="text-2xl font-extrabold mb-3">AWS</h3>
+                <p class="text-slate-600">Cloud architecture and deployment specialization.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl font-extrabold mb-3">Full Stack</h3>
+                <p class="text-slate-600">Modern web systems and enterprise application development.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl font-extrabold mb-3">AI/ML</h3>
+                <p class="text-slate-600">Predictive intelligence, automation, and scalable machine learning systems.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl font-extrabold mb-3">Zoho / Product Engineering</h3>
+                <p class="text-slate-600">Advanced software engineering and problem-solving foundations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FUTURE VISION -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="glass rounded-[40px] p-16 text-center">
+        <p class="font-mono text-xs uppercase tracking-[0.35em] text-slate-400 mb-4">Future Direction</p>
+        <h2 class="text-5xl font-extrabold gradient-text mb-8">Building Beyond Today’s Innovation Boundaries</h2>
+        <p class="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+            My long-term objective is to engineer globally impactful ecosystems across artificial intelligence, robotics, enterprise SaaS, and advanced automation—bridging technical excellence with transformative societal progress.
+        </p>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 bg-slate-900 text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-5xl font-extrabold mb-8">Building the Future Through Intelligent Innovation</h2>
+        <p class="text-slate-300 text-xl max-w-3xl mx-auto mb-10">
+            My journey is centered on creating scalable ecosystems across AI, robotics, enterprise SaaS, and transformative technology leadership.
+        </p>
+        <a href="contact.html" class="px-10 py-4 bg-blue-600 rounded-2xl font-bold hover:bg-blue-500 transition">Connect With Me</a>
+    </div>
+</section>
+
+<footer class="py-10 text-center text-xs uppercase tracking-widest text-slate-400 bg-slate-950">
+    © 2026 P. Aravind — Driven by Vision
+</footer>
+
+<script>
+AOS.init({ duration: 1000, once: true });
+</script>
+</body>
+</html>
